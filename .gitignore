@@ -1,0 +1,26 @@
+# 构建产物
+out/
+classes/
+gen/
+*.apk
+*.apk.idsig
+*.dex
+*.class
+
+# 临时 / 调试产物
+u*.xml
+ui-*.xml
+n1.png
+soak2.log
+tools/__pycache__/
+*.log
+*.tmp
+.pending-*
+
+# IDE / 系统
+.gradle/
+local.properties
+.idea/
+.DS_Store
+Thumbs.db
+soak2.ps1
