@@ -4,6 +4,11 @@
 
 界面为黑胶唱片 + 滚动歌词，包名 `com.local.bilimusic`，可与官方客户端共存。
 
+## 下载
+
+- **Android 安装包（APK）**：[bilimusic.apk v1.0](https://github.com/hjxxw/bilimusic/releases/download/v1.0/bilimusic.apk)（1.17 MB）
+- **全部发布版本**：[Releases](https://github.com/hjxxw/bilimusic/releases)
+
 ## 特性
 
 - **B 站搜索与解析**：搜索 / 粘贴 `bilibili.com/video/BV...`、`b23.tv` 短链均可。
